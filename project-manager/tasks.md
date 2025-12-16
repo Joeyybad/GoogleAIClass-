@@ -24,7 +24,10 @@ This document tracks all development tasks for the Pokémon Generator applicatio
 - [x] Collection is stored and retrieved in the indexeddb of the visiting browser.
 - [x] Implement dynamic resell value based on Pokémon rarity. (This covers the user request to "add a price to sell card by rarity").
 - [x] Implemented a Pokédex scoring system and Trainer Ranks. The score is calculated based on the rarity and ownership status (owned vs. resold) of each Pokémon in the collection.
+- [x] Upgrade the interface to look like a real pokedex from pokemon
 
 ## In Progress
 
 ## Planned
+
+- [ ] Add sound effects for generation and button clicks.
